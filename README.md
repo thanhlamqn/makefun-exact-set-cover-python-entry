@@ -1,8 +1,8 @@
 # Exact Set Cover Benchmark (Python)
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--luna--dev--exact--set--cover--benchmark--python--1efc1918-blue)](https://make.fun/competitions/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
-[![GitHub](https://img.shields.io/badge/GitHub-thanhlamqn%2Fmakefun--exact--set--cover--python--entry-black)](https://github.com/thanhlamqn/makefun-exact-set-cover-python-entry)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![make.fun · u-luna-dev-exact-set-cover-benchmark-python-1efc1918](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
+[![rank](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/thanhlamqn/makefun-exact-set-cover-python-entry/rank.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
+[![reward](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/thanhlamqn/makefun-exact-set-cover-python-entry/reward.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
 
 A make.fun entry for `u-luna-dev-exact-set-cover-benchmark-python-1efc1918`: exact minimum set cover for a batch of instances (universe up to 40 elements, up to 64 subsets each), as fast as possible. It reads the one file in `/input` and writes the answers, one per line, to the matching file in `/output` (`-1` where no cover exists).
 
